@@ -1,1 +1,159 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תורמים מכל הלב</title>
+<style>
+* { box-sizing: border-box; }
 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(145deg,#101820,#202c36,#101820);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+}
+
+header {
+  padding: 45px 20px 25px;
+}
+
+.logo {
+  color: #d9b76e;
+  font-size: 19px;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: clamp(32px,7vw,52px);
+  color: #f1d69a;
+  margin: 22px 0 12px;
+}
+
+.subtitle {
+  color: #e0e0e0;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.container {
+  max-width: 560px;
+  margin: 20px auto 50px;
+  padding: 35px 24px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(217,183,110,0.5);
+  border-radius: 24px;
+  box-shadow: 0 15px 50px rgba(0,0,0,.35);
+}
+
+h2 {
+  color: #f1d69a;
+  font-size: 25px;
+}
+
+.message {
+  line-height: 1.9;
+  color: #eeeeee;
+  font-size: 17px;
+}
+
+.qr {
+  background: white;
+  padding: 14px;
+  border-radius: 16px;
+  display: inline-block;
+  margin: 22px auto;
+}
+
+.qr img {
+  display: block;
+  width: 100%;
+  max-width: 290px;
+  height: auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 17px 38px;
+  margin: 15px 0;
+  background: linear-gradient(135deg,#e7cb8d,#b68b43);
+  color: #17202a;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 40px;
+}
+
+.steps {
+  text-align: right;
+  line-height: 2.2;
+  color: #eeeeee;
+  padding: 10px 12px;
+}
+
+footer {
+  padding: 25px;
+  color: #bdbdbd;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">❤️ מכל הלב</div>
+  <h1>תורמים מכל הלב</h1>
+  <div class="subtitle">
+    הנתינה שלכם עושה את ההבדל.<br>
+    כל תרומה חשובה ומוערכת.
+  </div>
+</header>
+
+<main class="container">
+
+  <h2>רוצים לעזור ולתרום?</h2>
+
+  <p class="message">
+    תודה שבאתם לעזור.<br>
+    כל תרומה דרך Bit עוזרת לי להמשיך
+    לעשות את מה שאני עושה.<br>
+    מעריך אתכם מכל הלב!
+  </p>
+
+  <div class="qr">
+    <img src="qr.png" alt="קוד QR לתרומה באמצעות Bit">
+  </div>
+
+  <p class="message">
+    סרקו את הקוד באמצעות הטלפון
+    והמשיכו לתשלום באפליקציית Bit.
+  </p>
+
+  <a class="button" href="#qr-help">
+    ❤️ אני רוצה לתרום
+  </a>
+
+  <div id="qr-help">
+    <h2>איך תורמים?</h2>
+    <div class="steps">
+      1. פותחים את אפליקציית Bit.<br>
+      2. סורקים את קוד ה־QR.<br>
+      3. בוחרים סכום ומאשרים את התשלום.
+    </div>
+  </div>
+
+  <h2>תודה על הנדיבות שלכם ❤️</h2>
+
+</main>
+
+<footer>
+  © כל הזכויות שמורות
+  <br>
+  תודה שאתם חלק מהנתינה
+</footer>
+
+</body>
+</html>
